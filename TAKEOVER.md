@@ -328,3 +328,4 @@ TIMECODE · WRITTEN BY · TRACKS · KIND · MODIFIED, every title sorts. In the 
 | Drag the line between panes | Resizes them (double click = equal) |
 | Dashboard word "N PANES" | Click: one more pane (1 to 5, then 1), long press: dialog to choose the number |
 | Mouse at the top | Red / yellow / green buttons appear; the title row shows every pane's path, end first |
+**Line for big downloads (17.11.2026):** over 50 MB with Connection Keeper not running, only through the Nothing Phone (cable, else hotspot "Something"), never Mantra; see MANTRA_MANIFEST modules/big-downloads-network.md.
